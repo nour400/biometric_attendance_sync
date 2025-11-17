@@ -1,0 +1,200 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-10-15 07:10:52.052100",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "erp_configuration_section",
+  "erpnext_version",
+  "logs_directory",
+  "column_break_qiso",
+  "pull_frequency",
+  "import_start_date",
+  "section_break_kxht",
+  "device_id",
+  "ip_address",
+  "port",
+  "is_active",
+  "clear_on_fetch",
+  "column_break_vekm",
+  "punch_direction",
+  "latitude",
+  "longitude",
+  "biometric_sync_configuration_section",
+  "last_started",
+  "column_break_mvqy",
+  "pid",
+  "script_status"
+ ],
+ "fields": [
+  {
+   "fieldname": "device_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Device ID",
+   "reqd": 1
+  },
+  {
+   "fieldname": "ip_address",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "IP Address",
+   "reqd": 1
+  },
+  {
+   "default": "4370",
+   "fieldname": "port",
+   "fieldtype": "Int",
+   "label": "Port"
+  },
+  {
+   "default": "AUTO",
+   "fieldname": "punch_direction",
+   "fieldtype": "Select",
+   "label": "Punch Direction",
+   "options": "\nAUTO\nIN\nOUT"
+  },
+  {
+   "default": "0",
+   "fieldname": "clear_on_fetch",
+   "fieldtype": "Check",
+   "label": "Clear Data After Fetch"
+  },
+  {
+   "default": "0",
+   "fieldname": "latitude",
+   "fieldtype": "Float",
+   "label": "Latitude"
+  },
+  {
+   "default": "0",
+   "fieldname": "longitude",
+   "fieldtype": "Float",
+   "label": "Longitude"
+  },
+  {
+   "default": "1",
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active"
+  },
+  {
+   "fieldname": "script_status",
+   "fieldtype": "Select",
+   "label": "Script Status",
+   "options": "Running\nStopped\nError"
+  },
+  {
+   "fieldname": "last_started",
+   "fieldtype": "Datetime",
+   "label": "Last Started"
+  },
+  {
+   "fieldname": "pid",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Process ID"
+  },
+  {
+   "fieldname": "column_break_vekm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "erpnext_version",
+   "fieldtype": "Int",
+   "label": "ERPNEXT Version"
+  },
+  {
+   "fieldname": "logs_directory",
+   "fieldtype": "Data",
+   "label": "Logs Directory"
+  },
+  {
+   "fieldname": "pull_frequency",
+   "fieldtype": "Int",
+   "label": "Pull Frequency"
+  },
+  {
+   "fieldname": "section_break_kxht",
+   "fieldtype": "Section Break",
+   "label": "Biometric Device Configuration"
+  },
+  {
+   "fieldname": "column_break_qiso",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "import_start_date",
+   "fieldtype": "Data",
+   "label": "Import Start Date"
+  },
+  {
+   "fieldname": "biometric_sync_configuration_section",
+   "fieldtype": "Section Break",
+   "label": "Syncing Process Info"
+  },
+  {
+   "fieldname": "erp_configuration_section",
+   "fieldtype": "Section Break",
+   "label": "ERP Configuration"
+  },
+  {
+   "fieldname": "column_break_mvqy",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2025-11-13 10:51:47.449275",
+ "modified_by": "Administrator",
+ "module": "biometric_attendance_sync",
+ "name": "Biometric Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "HR Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "HR User",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "HR Check-in Assistant",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

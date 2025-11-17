@@ -1,0 +1,66 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-10-28 12:11:12.208744",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "status",
+  "lift_off_timestamp",
+  "push_timestamp",
+  "pull_timestamp",
+  "mission_accomplished_timestamp"
+ ],
+ "fields": [
+  {
+   "fieldname": "lift_off_timestamp",
+   "fieldtype": "Data",
+   "label": "Lift Off Timestamp"
+  },
+  {
+   "fieldname": "push_timestamp",
+   "fieldtype": "Data",
+   "label": "Push Timestamp"
+  },
+  {
+   "fieldname": "pull_timestamp",
+   "fieldtype": "Data",
+   "label": "Pull Timestamp"
+  },
+  {
+   "fieldname": "mission_accomplished_timestamp",
+   "fieldtype": "Data",
+   "label": "Mission Accomplished Timestamp"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Success\nFailed"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-10-28 12:21:42.495497",
+ "modified_by": "Administrator",
+ "module": "biometric_attendance_sync",
+ "name": "Biometric Status Log",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
